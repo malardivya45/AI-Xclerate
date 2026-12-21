@@ -1,0 +1,11 @@
+E01|Coding Contest|24-10-2026|FN|Computer Lab|50|100
+E02|Paper Presentation|24-10-2026|AN|Seminar Hall|60|150
+E03|Web Design|25-10-2026|FN|Lab 2|40|100
+E04|Debugging|25-10-2026|AN|Computer Lab|30|50
+E05|Quiz Competition|26-10-2026|FN|Auditorium|100|75
+E06|Project Expo|26-10-2026|AN|Main Hall|80|200
+E07|Circuit Design|27-10-2026|FN|ECE Lab|35|100
+E08|Poster Presentation|27-10-2026|AN|Seminar Hall|45|100
+E09|Robotics Challenge|28-10-2026|FN|Workshop|25|250
+E10|Photography Contest|28-10-2026|AN|Open Auditorium|40|50
+E11|HUSTI\LING|21-09-2026|FN|RKR SCHOOL|1|100

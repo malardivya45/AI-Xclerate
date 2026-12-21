@@ -1,0 +1,59 @@
+EVENT REGISTRATION SYSTEM - SAMPLE RUN
+
+1. VIEW EVENTS
+
+===== EVENT REGISTRATION SYSTEM =====
+1. Add Event
+2. View Events
+3. Register Participant
+4. Cancel Registration
+5. Event Report
+6. Participant Events
+7. Exit
+
+Enter choice: 2
+
+--- All Events ---
+ID: E01
+Name: Coding Contest
+Date: 24-10-2026
+Slot: FN
+Venue: Computer Lab
+Seats: 50
+Fee: 100
+
+2. REGISTER PARTICIPANT
+
+Enter choice: 3
+Event ID: E01
+Register Number: 7376252IT010
+Participant Name: Sample Student
+Department: IT
+Phone Number: 9500012360
+
+Sample Student registered successfully.
+
+3. EVENT REPORT
+
+Enter choice: 5
+Event ID: E01
+
+Event Name: Coding Contest
+Seat Limit: 50
+Registered: 3
+Waitlist: 1
+Registration Fee: 100
+Fees Collected: 300
+
+4. CANCEL REGISTRATION
+
+Enter choice: 4
+Event ID: E01
+Register Number: 7376252IT010
+
+Registration cancelled.
+
+5. EXIT
+
+Enter choice: 7
+Thank you!
